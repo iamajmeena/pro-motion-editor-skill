@@ -1,6 +1,9 @@
 playwright>=1.40
 numpy
+scipy
 pillow
+matplotlib
+opencv-python
 faster-whisper
 fonttools
 brotli

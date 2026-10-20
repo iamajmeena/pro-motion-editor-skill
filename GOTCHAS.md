@@ -18,3 +18,12 @@
 ## 2026-10-08
 - ffmpeg piping the .mov audio straight into numpy returned empty (container has extra data streams); use a pre-extracted wav (-vn -ac 1 -ar 16000) for RMS dip measurements.
 - 4K onetake renders: hook 184 frames ~12 min and body 1027 frames ~31 min with 8 workers; use --workers 5 --recycle 60 when other jobs run, and --resume on crash.
+
+## v0.2.0 (2026-10-20)
+- A beat can PASS every verify leg and still be rejected (prefilled cards). Review construction frames, not just numbers.
+- Under the fast-pacing rule verify's rest leg (still / quiet) FAILS by design; with a music bed the audio quiet leg also fails (onetake infra: 0.007). Report it, don't pad holds.
+- Plain dark red at 50 % over a teal/coloured set goes muddy brown: desaturate the background first (RULES #29).
+- A small circle crop on a speaker who moves cuts the face; use a face-tracked rounded square.
+- Foley 70 %+ under 300 Hz with a bass-heavy track blurs into one low thud; several "sub" hits are the usual cause. High-pass the foley.
+- On-grid hits flam when the music's kicks sit late against the grid (onetake infra measured 141 ms); measure the offset.
+- `scripts/look.py` and `scripts/gallery.py` need `looks/` and `gallery/` (shipped since v0.2.0) plus fonttools + brotli.

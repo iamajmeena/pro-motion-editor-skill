@@ -1,5 +1,14 @@
 # Pro-Motion Editor (glyph-motions) — Claude Code skill + living knowledge base
 
+**Version 0.2.0** (2026-10-20) · [CHANGELOG](CHANGELOG.md)
+
+### What's new in v0.2.0
+- Construction law: no prefilled cards, every spoken word maps to a visible construction action, a technical PASS is not approval.
+- Fast, larger-than-life pacing; full-screen / overlay / text-behind-speaker layer mix; blood red only as a short impact on negative words.
+- Safe zones per format (9:16 full-frame, strict Instagram, project-specific, 16:9 title-safe); confirm the format first.
+- Sound: SFX always as a separate WAV, varied samples, crisp mix numbers from onetake's newest cases; HD draft before 4K; paste-ready VO scripts.
+- onetake engine re-synced (upstream 2026-10-12): `looks/` and the move `gallery/` now ship, plus onetake's operated-camera, curve and look rules.
+
 ## Preview — one skill, many kinds of videos
 Silent GIF cuts (3-4 s each) from real builds. Same engine, very different looks.
 
@@ -59,5 +68,5 @@ Tools: `scripts/new_reel.py` (project + face frames + transcript), `scripts/tran
 `scripts/make_preview.py` (playable copy / GIF), `templates/reel9x16/comp.html` (vertical starter, test render passed: 270 frames, no page errors).
 
 ## Contents now
-`SKILL.md` (entry) · `lib/` (onetake motion.js + ui_kit.js + our glyph.js) · `scripts/` (render, stills, vstills, probe, analyze_ref, ...) ·
-`templates/` · `references/` (onetake docs) · `examples/` (Juno, DDR, Screenlark build code, no media) · `LICENSE` + `NOTICE`.
+`SKILL.md` (entry) · `RULES.md` (38 curated rules) · `lib/` (onetake motion.js + ui_kit.js + our glyph.js) · `scripts/` (render, stills, vstills, probe, analyze_ref, look, gallery, ...) ·
+`looks/` + `gallery/` (onetake looks and move sheets) · `templates/` · `references/` (onetake docs) · `examples/` (Juno, DDR, Screenlark build code, no media) · `CHANGELOG.md` · `LICENSE` + `NOTICE`.

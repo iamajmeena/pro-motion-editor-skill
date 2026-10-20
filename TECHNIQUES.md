@@ -21,3 +21,14 @@
 - Camera over a real recording still/clip: clamp the camera centre to the real-UI area per world (lim [x0,x1,y0,y1]) and use a zoom high enough that the card window fits inside it, otherwise wallpaper/taskbar bands show. Crossfade windows of consecutive layers must overlap.
 - Stable windows in a screen recording: 10 fps 160x90 frame-diff, keep runs < 2-3 diff for >= 2 s; recorder zoom animations are real recording but can contain wallpaper, so avoid or clamp.
 - 4K onetake: default workers (cores-2, max 8) is ~1.5x faster than a cautious 5; on crash use --resume. Concat finished 4K segments with `ffmpeg -f concat -c copy` (same codec params from render.py) instead of re-encoding.
+
+## v0.2.0 additions (2026-10-20)
+- Text behind the speaker: per-frame person mattes (MediaPipe selfie_multiclass -> PNG/JPG sequence next to the face frames), ground order = footage -> tint -> behind-text -> person. The same mattes give a per-frame face box for rounded-square windows that follow a moving speaker.
+- Blood-red impact: desaturate the background layer, overlay ~50 % #6e000a, multiply rgb(255,150,150), person layer untouched on top; ~0.8 s on the negative word with a big word slam + one big hit.
+- One-beat review page: `beat.html` that loads the film with `window.BEAT=[t0,t1]` so a single beat can be stilled / trialled before the reel is built.
+- Graded footage: let the user grade in Resolve, render the graded range to a 4K intermediate, cut silences with a script on that file (keeps the grade), then extract jpg frames for the comp. Portrait stills: use a true 9:16 grabber (vstills.py), not stills.py (squashes to 16:9).
+- SFX score: decode library samples to 48 kHz WAV, align each sample's PEAK to the visual hit time from the comp's `__events()`, write `sfx-<name>.wav` from frame 0. Mix to −16 LUFS master, −4 dBTP ceiling.
+- Music grid (onetake domino/infra): `beat(n) = offset + n·60/BPM`; measure the track's real kick offset first and shift the track, not the picture.
+- Imagery without canvas (onetake infra): real photos with SVG filters — `feComponentTransfer` tables for false colour / heat, a per-image `luminanceToAlpha` filter whose intercept is set per seek to "cool" a photo in, DOM divs for block reveals, `image-rendering: pixelated` for a low-res stage.
+- Camera in dense 3D runs (onetake domino): ride with the subject (FPV-like) then pull back in steps, one step per beat; left-right swings read stiff.
+- Looks: `python scripts/look.py apply <look|look.json> comp.html` writes look.js (8 colour tokens as CSS vars + OFL faces subset and inlined); chain `window.__ready` on `LOOK.ready`.
