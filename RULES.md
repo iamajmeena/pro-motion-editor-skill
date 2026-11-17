@@ -67,3 +67,13 @@ A project's own AGENTS.md / RULES.md / CLAUDE.md wins over this file. If unsure 
 36. HD draft first, always (`render phle hmesa full hd`); 4K only after approval (#3). Do not wait on side work (downloads) before starting a render; keep the user posted while it runs.
 37. VO scripts for ElevenLabs are paste-ready: plain text with emotion tags in [brackets] only, in one code block in chat and saved as .txt. No tables, timings, scene numbers or visual notes inside it; the visual plan is a separate file.
 38. Keep a running `NOTES.md` per project with every instruction and decision as it is given ("jo bhi chizze hai md file me likhte jaana").
+
+## 10. Nov 2026 additions (Proxy reel: 3 rejections, then "very very good")
+39. "Is type ka edit" = copy the reference's MOTION, TYPE, DEPTH and STORY, not its colours. Study it at native fps around every text/animation moment (crop + 15–30 fps strips), never only 3–4 fps contact sheets. If the result "looks Claude-made" it failed.
+40. STORY CARRIER beats decoration: make the presenter's own video the object of the story (it shrinks into an editor window, the caption strip becomes the timeline clip, the cursor performs the spoken action: lag = held frames + red timecode, "3 solutions" = blade cuts the clip in 3, proxy = window shrinks + softens, render = sharp again). Start from `examples/proxy-editor-ui/`.
+41. Build on this skill's template + `glyph.js` (camera to every click, per-beat tilt, glass). Three hand-rolled canvas versions were rejected before this.
+42. Nothing arrives the same way twice: alternate left/right/top/bottom/from-camera entrances, with RUBBER motion (spring overshoot, squash/stretch along the travel, jelly settle). Every element gets a short digital entrance (flicker, slice offset, scan bar); text decodes from glyphs with a caret.
+43. The cursor must PLAY: curved paths, orbit before a click, double clicks when impatient, drags, swipes, holding a pen while text is handwritten, tilt by velocity.
+44. Face tracking: camera/zoom follow the head on full-frame shots (head track from mattes); an AE-style tracking box on the face is a short hook accent (first 1–2 s), not a running overlay.
+45. Never "fix" a video already delivered; put the fix in the next build. Every review file has the voice muxed (SFX also as a separate WAV).
+46. Do not wrap the reel in a fake monitor/studio shot just because a reference was filmed off a screen with a phone.

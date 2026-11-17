@@ -2,12 +2,12 @@
 name: pro-motion-editor
 license: PolyForm Noncommercial 1.0.0 (derivative of onetake — see LICENSE / NOTICE)
 metadata:
-  version: 0.2.0
+  version: 0.3.0
   engine: onetake (feitangyuan/onetake, synced to 4157581 / 2026-10-12)
 description: "Pro-Motion Editor — Claude Code skill for promo videos, reels, YouTube videos, ads and product motion graphics (9:16 and 16:9) the glyph-motions way — onetake's deterministic HTML composition + shutter-blur render pipeline, plus a hard-won rule set: every visual built in stages on the spoken word (no prefilled cards), fast larger-than-life pacing, camera that travels to every click, 3D perspective that changes per beat, glass panels that FORM, full-screen / overlay / text-behind-speaker layer mix, blood-red impact on negative words, per-format safe zones, real UIs, SFX as a separate WAV, HD draft before 4K. Use for any animation / motion graphic / ad / reel for a talking-head or product, Hinglish voice-driven cuts, YouTube launch films, and when the user says 'one take', 'glyph', 'animation', 'ad', 'reel graphics'."
 ---
 
-# Pro-Motion Editor (glyph-motions) · v0.2.0
+# Pro-Motion Editor (glyph-motions) · v0.3.0
 
 onetake (Patrick, feitangyuan/onetake) is the engine; glyph-motions is the taste. Read `RULES.md` first — it is the
 curated list of rules that came from real corrections. Then `TECHNIQUES.md`, `GOTCHAS.md`. `CORRECTIONS.md` and

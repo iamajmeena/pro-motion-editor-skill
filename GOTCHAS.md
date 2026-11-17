@@ -27,3 +27,10 @@
 - Foley 70 %+ under 300 Hz with a bass-heavy track blurs into one low thud; several "sub" hits are the usual cause. High-pass the foley.
 - On-grid hits flam when the music's kicks sit late against the grid (onetake infra measured 141 ms); measure the offset.
 - `scripts/look.py` and `scripts/gallery.py` need `looks/` and `gallery/` (shipped since v0.2.0) plus fonttools + brotli.
+
+## Nov 2026 (Proxy reel)
+- render.py launches Chromium without GPU flags: canvas blur/shadow/text draw on the CPU (GPU ~9 %, NVENC 0 %) and the final encode is libx264. MEASURED 2026-11-18 (Ryzen 7 3800X 16T, RTX 2060, 100-frame slice, 16 workers): default Chromium = SwiftShader (CPU) 38.4 s; `render_gpu.py --gpu` = ANGLE D3D11 on the RTX 2060 36.9 s (only ~4 % faster, PSNR 46.9 dB = visually identical). Encode 100 frames: libx264 2.1 s, NVENC 1.1 s. The real bottleneck is screenshot PNG capture + shutter-blur averaging on the CPU (~4 captures/frame), not drawing, so the GPU cannot speed this pipeline much. Speed levers that matter: all cores (`--workers 16`; 6 workers was ~2x slower), fewer shutter samples on drafts (`--samples-max`), and NVENC for the final encode.
+- A big window morph on a spring with low damping overshoots far (h shrank to ~200 px from 1920): use zeta >= .6 for large morphs.
+- `film.js` loaded before a shared `common.js`: top-level const names collide (SyntaxError). Single-file comps avoid this.
+- Bash heredocs with mixed quotes inside Python patches break ("unexpected EOF"): write the patch as a .py file.
+- vstills/onetake render a picture only; mux the voice (and a review SFX mix) before sending anything.

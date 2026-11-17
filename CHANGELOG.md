@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.3.0 — 2026-11-18
+- **Editor-UI story carrier** (the approved Proxy reel): `examples/proxy-editor-ui/` (v4 approved comp, v6 with all creator notes, plan, reference study, face track, SFX builder).
+- **RULES #39–#46**: copy motion/type/story not colours; story carrier; build on the template; varied rubber entrances + digital FX; a cursor that plays; face tracking (box only as a 1–2 s accent); never fix delivered videos; no fake monitor wrap.
+- **`scripts/render_gpu.py`**: render.py variant with `--gpu` (Chromium ANGLE/D3D11 GPU raster), `--nvenc` (h264_nvenc encode) and default workers = all logical cores. onetake's render.py stays unchanged. Measured: GPU raster only ~4 % faster (capture + shutter averaging are CPU-bound), NVENC halves the encode step.
+- GOTCHAS: CPU-only Chromium path, spring overshoot on big morphs, picture-only renders.
+
 ## v0.2.0 — 2026-10-20
 
 ### Merged from onetake (engine synced to feitangyuan/onetake 4157581, 2026-10-12)
